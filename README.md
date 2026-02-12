@@ -79,7 +79,7 @@ loginflutter
 Masuk ke folder backend:
 
 ```bash
-cd backend
+cd laravel-api-flutter
 ```
 
 ## 1️⃣ Install Dependency
