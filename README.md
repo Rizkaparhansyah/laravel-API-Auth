@@ -67,7 +67,7 @@ flutter --version
 1. Buat database baru:
 
 ```
-auth_flutter
+loginflutter
 ```
 
 2. Import struktur database dengan menjalankan migration Laravel (lihat langkah backend).
